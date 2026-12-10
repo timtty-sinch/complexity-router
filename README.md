@@ -28,10 +28,9 @@ flowchart LR
 **What it means:** the router is very cheap on everything it keeps away from Opus, cutting that spend by roughly 80% with no failed answer checks. The total goes up because the three prompts it rated 8 or above went to Opus, which wrote long, thinking-heavy answers at a much higher price per token. A blind judge then preferred the Opus answer in every one of those comparisons, so the extra spend bought a measurable quality gain rather than waste. The threshold for Opus stays at 8.
 
 ```mermaid
-pie showdata
-    title Where the router's $16.31 went
-    "3 prompts routed to Opus (12% of requests)" : 15.91
-    "22 prompts routed to Haiku or Sonnet (88% of requests)" : 0.40
+pie title Where the router's $16.31 went
+    "3 prompts sent to Opus, 12% of requests ($15.91)" : 15.91
+    "22 prompts sent to Haiku or Sonnet, 88% of requests ($0.40)" : 0.40
 ```
 
 ## Benchmark: cost and correctness
