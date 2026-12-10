@@ -1,0 +1,18 @@
+{
+  "local": {
+    "baseUrl": "http://localhost:8000",
+    "model": null,
+    "reasoningEffort": "none",
+    "timeoutMs": 30000
+  },
+  "thresholds": { "sonnet": 4, "opus": 8 },
+  "tiers": {
+    "haiku": { "provider": "amazon-bedrock", "model": "us.anthropic.claude-haiku-5-5", "thinkingLevel": "low" },
+    "sonnet": { "provider": "amazon-bedrock", "model": "us.anthropic.claude-sonnet-5-5", "thinkingLevel": "medium" },
+    "opus": { "provider": "amazon-bedrock", "model": "us.anthropic.claude-opus-5-5", "thinkingLevel": "medium" }
+  },
+  "fallbackTier": "sonnet",
+  "directTier": "sonnet",
+  "rubric": ".agents/skills/complexity-routing/references/rubric.md",
+  "log": ".pi/routing-log.jsonl"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "complexity-routing",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Complexity-based model routing for pi: a local model classifies, Claude Haiku/Sonnet/Opus 5.5 execute.",
+  "scripts": {
+    "classify": "tsx src/cli/classify.ts",
+    "eval": "tsx tests/eval-classifier.ts",
+    "test:sdk": "tsx tests/sdk-pipeline.ts",
+    "test:cli": "bash tests/cli-pipeline.sh",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "1.8.0",
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}

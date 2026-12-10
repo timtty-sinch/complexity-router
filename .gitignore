@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+.cursor/
+.env*
+*.pem
+*.key
+
+# Local routing decisions and raw benchmark output; only the reports are published.
+.pi/routing-log.jsonl
+results/bifrost-run.*
+results/**/answers.jsonl
+results/**/results.csv

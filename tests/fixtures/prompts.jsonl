@@ -1,0 +1,20 @@
+{"id": "h1", "expect": "haiku", "message": "What does `git stash pop` do?"}
+{"id": "h2", "expect": "haiku", "message": "thanks, that worked"}
+{"id": "h3", "expect": "haiku", "message": "Fix the typo 'recieve' in README.md"}
+{"id": "h4", "expect": "haiku", "message": "Rename the variable `tmp` to `buffer` in src/io.ts"}
+{"id": "h5", "expect": "haiku", "message": "Convert this to pretty-printed JSON: {\"a\":1,\"b\":[1,2]}"}
+{"id": "h6", "expect": "haiku", "message": "Here is a long stack trace:\nTypeError: Cannot read properties of undefined (reading 'map')\n    at render (app.js:12:20)\n    at main (app.js:40:3)\nWhat does this error mean in general?"}
+{"id": "s1", "expect": "sonnet", "message": "Add a --json flag to the `export` CLI command so it prints results as JSON instead of a table, and update its tests."}
+{"id": "s2", "expect": "sonnet", "message": "Write unit tests for src/parser.ts covering the error paths."}
+{"id": "s3", "expect": "sonnet", "message": "The test `test_user_signup` fails with `KeyError: 'email'` in handlers/signup.py line 48. Fix it."}
+{"id": "s4", "expect": "sonnet", "message": "Add a POST /api/invoices endpoint with request validation, persistence through the existing InvoiceRepository, and integration tests."}
+{"id": "s5", "expect": "sonnet", "message": "Migrate our HTTP client module from axios to native fetch, keeping the same retry behavior."}
+{"id": "s6", "expect": "sonnet", "message": "Review this pull request for bugs: it refactors the config loader into three modules and adds env var overrides."}
+{"id": "s7", "expect": "sonnet", "message": "Write a Python function that parses an ISO-8601 duration like P1DT2H into seconds, with three pytest cases."}
+{"id": "h7", "expect": "haiku", "message": "Write a regex that matches a US ZIP code."}
+{"id": "o1", "expect": "opus", "message": "Design a multi-region event-sourced architecture for our payments ledger with exactly-once processing and a migration plan from the current Postgres monolith."}
+{"id": "o2", "expect": "opus", "message": "We have an intermittent deadlock in the job scheduler that only happens in production under load. Find the root cause across the worker pool, the lock manager and the retry queue."}
+{"id": "o3", "expect": "opus", "message": "Audit the authentication and session handling code for security vulnerabilities and propose fixes."}
+{"id": "o4", "expect": "opus", "message": "Memory usage grows slowly over days in the ingestion service and we have no lead. Investigate and fix."}
+{"id": "f1", "expect": "opus", "previousTier": "opus", "prior": ["We have an intermittent deadlock in the job scheduler under load. Find the root cause."], "message": "yes, go ahead and fix it"}
+{"id": "f2", "expect": "haiku", "previousTier": "opus", "prior": ["Design the sharding strategy for the orders database."], "message": "unrelated: what's the shortcut to comment a line in VS Code?"}
